@@ -5,6 +5,6 @@
   * [[Usage of Shippable CI|Shippable-CI]]
   * [[Usage of Maven|Maven]]
   * [[How to install CogniCrypt|CogniCrypt-Installation-Tutorial]]
-  * [How to use provider detection analysis|Provider-Detection]]
+  * [[How to use provider detection analysis|Provider-Detection-Analysis]]
 * [[Project Groups SICS|Project-Group---SICS-17-18]]
   * [[Meetings|Weekly-Meetings]]

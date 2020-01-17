@@ -1,5 +1,3 @@
-# How to use provider detection analysis
-
 The static code analysis of CogniCrypt, now supports the detection of the provider used in cryptographic APIs. The moment a provider is detected, the rules for that provider will be fetched and used. If the rules of the detected provider are not present, then the JCA default rules will be used in turn. So far, only the BouncyCastle (BC) provider rules are supported. Additional rulesets from other 3rd party providers will be added in the future.
 
 ## What is a provider?
