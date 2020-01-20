@@ -15,7 +15,7 @@ Instead, for creating the _Cipher_ object, the statement should be: <br>
 The second argument of the method `getInstance()` is for specifying the provider that will be used for constructing this Cipher object. <br>
 We can also specify no provider and in turn, JCA will supply a Cipher object implemented from one of their built-in providers. The provider argument can be of type **java.lang.String** or **java.security.Provider**.
 
-More information regarding what a provider is and how to specify it can be found under the following [link](https://docs.oracle.com/javase/8/docs/technotes/guides/security/crypto/CryptoSpec.htmlhttps://docs.oracle.com/javase/8/docs/technotes/guides/security/crypto/CryptoSpec.html#Architecture).
+More information regarding what a provider is and how to specify it can be found under the following [link](https://docs.oracle.com/javase/8/docs/technotes/guides/security/crypto/CryptoSpec.html#Architecture).
 
 ## How to use the provider detection option in CogniCrypt?
 
