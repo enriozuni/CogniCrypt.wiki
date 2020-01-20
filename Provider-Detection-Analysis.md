@@ -33,8 +33,7 @@ BC provider also gives support for Post-Quantum Computing (PQC) algorithms. For 
 There is no need to download a separate BCPQC jar since all the algorithms are in the same BC jar. For using the PQC algorithms in BC provider, a similar statement should be typed: `Cipher cipher = Cipher.getInstance(algorithm, "BCPQC");`. <br>
 BouncyCastle also provides implementation regarding the Java Secure Socket Extension (JSSE). JSSE provides a set of packages that enable secure Internet communications.  For using the JSSE provider of BouncyCastle, a separate BC_TLS jar must be downloaded. In here, the following statement should be added at the beginning of the codebase as well: <br>
 `Security.addProvider(new BouncyCastleJsseProvider());`. <br>
-Then, for using the JSSE implementation of BouncyCastle, the provider is called in the following statement: <br>
-`SSLContext clientContext = SSLContext.getInstance("TLS", “BCJSSE”);`.
+Then, for using the JSSE implementation of BouncyCastle, the provider is called in the following statement: `SSLContext clientContext = SSLContext.getInstance("TLS", “BCJSSE”);`.
 
 More information on how to install a 3rd party provider (or BouncyCastle in this case) can be found in the following [link](https://justrocketscience.com/post/install-bouncy-castle/).
 
