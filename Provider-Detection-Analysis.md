@@ -25,8 +25,7 @@ all we need to do is to tick the `Enable provider detection analysis` checkbox. 
 ## How to use a 3rd party provider?
 
 We will take as an example the BouncyCastle (BC) provider since all its rules are implemented. Firstly, we need to add the BC provider at the beginning of the codebase. This is done through the statement: `Security.addProvider(new BouncyCastleProvider());`. <br>
-The BC jar has to be downloaded as well. The BC provider jar includes the implementation for all JCA classes such as Cipher, Mac, MessageDigest and so on. Then the BC provider is used in the following way: <br>
-`Cipher cipher = Cipher.getInstance(algorithm, "BC");`. <br>
+The BC jar has to be downloaded as well. The BC provider jar includes the implementation for all JCA classes such as Cipher, Mac, MessageDigest and so on. Then the BC provider is used in the following way: `Cipher cipher = Cipher.getInstance(algorithm, "BC");`. <br>
 The algorithm parameter can be any of the supported algorithms by BC provider who implements the Cipher object.
 Different providers support a various number of cryptographic algorithms. One provider can support 10 algorithms for a given crypto object and another provider can support 20 algorithms. <br>
 BC provider also gives support for Post-Quantum Computing (PQC) algorithms. For using the PQC algorithms, the following statement should be added at the beginning of the codebase: `Security.addProvider(new BouncyCastlePQCProvider());`. <br>
