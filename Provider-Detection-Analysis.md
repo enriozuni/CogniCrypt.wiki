@@ -8,7 +8,7 @@ These classes are also known as _engine_ ones. JCA only specifies the interface 
 
 ## How is a provider specified?
 
-When creating an object from an engine class, there is no need for calling a constructor like: `Object object = new Object();` <br>
+When creating an object from an engine class, there is no need for calling a constructor like: `Object object = new Object();`
 Instead, for creating the _Cipher_ object, the statement should be: `Cipher cipher = Cipher.getInstance(algorithm, provider)`. <br>
 The second argument of the method `getInstance()` is for specifying the provider that will be used for constructing this Cipher object. <br>
 We can also specify no provider and in turn, JCA will supply a Cipher object implemented from one of their built-in providers. The provider argument can be of type **java.lang.String** or **java.security.Provider**.
