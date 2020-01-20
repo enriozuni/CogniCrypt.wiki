@@ -25,15 +25,16 @@ all we need to do is to tick the `Enable provider detection analysis` checkbox. 
 ## How to use a 3rd party provider?
 
 We will take as an example the BouncyCastle (BC) provider since all its rules are implemented. Firstly, we need to add the BC provider at the beginning of the codebase. This is done through the statement: `Security.addProvider(new BouncyCastleProvider());`. <br>
-The BC jar has to be downloaded as well. The BC provider jar includes the implementation for all JCA classes such as Cipher, Mac, MessageDigest and so on. <br>
-Then the BC provider is used in the following way: `Cipher cipher = Cipher.getInstance(algorithm, "BC");`. <br>
+The BC jar has to be downloaded as well. The BC provider jar includes the implementation for all JCA classes such as Cipher, Mac, MessageDigest and so on. Then the BC provider is used in the following way: <br>
+`Cipher cipher = Cipher.getInstance(algorithm, "BC");`. <br>
 The algorithm parameter can be any of the supported algorithms by BC provider who implements the Cipher object.
 Different providers support a various number of cryptographic algorithms. One provider can support 10 algorithms for a given crypto object and another provider can support 20 algorithms. <br>
 BC provider also gives support for Post-Quantum Computing (PQC) algorithms. For using the PQC algorithms, the following statement should be added at the beginning of the codebase: `Security.addProvider(new BouncyCastlePQCProvider());`. <br>
 There is no need to download a separate BCPQC jar since all the algorithms are in the same BC jar. For using the PQC algorithms in BC provider, a similar statement should be typed: `Cipher cipher = Cipher.getInstance(algorithm, "BCPQC");`. <br>
 BouncyCastle also provides implementation regarding the Java Secure Socket Extension (JSSE). JSSE provides a set of packages that enable secure Internet communications.  For using the JSSE provider of BouncyCastle, a separate BC_TLS jar must be downloaded. In here, the following statement should be added at the beginning of the codebase as well:
 `Security.addProvider(new BouncyCastleJsseProvider());`. <br>
-Then, for using the JSSE implementation of BouncyCastle, the provider is called in the following statement: `SSLContext clientContext = SSLContext.getInstance("TLS", “BCJSSE”);`.
+Then, for using the JSSE implementation of BouncyCastle, the provider is called in the following statement: <br>
+`SSLContext clientContext = SSLContext.getInstance("TLS", “BCJSSE”);`.
 
 More information on how to install a 3rd party provider (or BouncyCastle in this case) can be found in the following [link](https://justrocketscience.com/post/install-bouncy-castle/).
 
