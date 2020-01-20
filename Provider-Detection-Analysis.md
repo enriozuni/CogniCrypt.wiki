@@ -29,7 +29,8 @@ The BC jar has to be downloaded as well. The BC provider jar includes the implem
 The algorithm parameter can be any of the supported algorithms by BC provider who implements the Cipher object.
 Different providers support a various number of cryptographic algorithms. One provider can support 10 algorithms for a given crypto object and another provider can support 20 algorithms. <br>
 BC provider also gives support for Post-Quantum Computing (PQC) algorithms. For using the PQC algorithms, the following statement should be added at the beginning of the codebase: `Security.addProvider(new BouncyCastlePQCProvider());`. <br>
-There is no need to download a separate BCPQC jar since all the algorithms are in the same BC jar. For using the PQC algorithms in BC provider, a similar statement should be typed: `Cipher cipher = Cipher.getInstance(algorithm, "BCPQC");`. <br>
+There is no need to download a separate BCPQC jar since all the algorithms are in the same BC jar. For using the PQC algorithms in BC provider, a similar statement should be typed: <br>
+`Cipher cipher = Cipher.getInstance(algorithm, "BCPQC");`. <br>
 BouncyCastle also provides implementation regarding the Java Secure Socket Extension (JSSE). JSSE provides a set of packages that enable secure Internet communications.  For using the JSSE provider of BouncyCastle, a separate BC_TLS jar must be downloaded. In here, the following statement should be added at the beginning of the codebase as well: <br>
 `Security.addProvider(new BouncyCastleJsseProvider());`. <br>
 Then, for using the JSSE implementation of BouncyCastle, the provider is called in the following statement: `SSLContext clientContext = SSLContext.getInstance("TLS", “BCJSSE”);`.
